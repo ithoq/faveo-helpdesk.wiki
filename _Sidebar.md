@@ -1,7 +1,7 @@
 **Installation and Upgrade Guide**
-* [GUI Install Wizard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard)
-* [Manual Install](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Manual-Install)
-* [CLI Install](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI)
+* [GUI Install Wizard](https://github.com/ithoq/faveo-helpdesk/wiki/GUI-Install-Wizard)
+* [Manual Install](https://github.com/ithoq/faveo-helpdesk/wiki/Manual-Install)
+* [CLI Install](https://github.com/ithoq/faveo-helpdesk/wiki/Install-Faveo-via-CLI)
 * [Server Requirements](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 * [Installation with Apache](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installation-with-Apache-2.4)
 * [Installation with cPanel](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installation-with-cPanel)
